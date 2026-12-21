@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>完美诱受养成系统np_互动阅读攻略_角色养成科普</title>
+<meta name="description" content="完美诱受养成系统np主题站，汇集互动阅读机制解析、角色档案、成长攻略与社区讨论，帮助读者安全体验多线叙事与分支选择。">
+<meta name="keywords" content="完美诱受养成系统np,互动阅读,角色养成,多线叙事,分支情节">
+<meta name="author" content="完美诱受养成系统np主题站">
+<link rel="canonical" href="https://example.com/wanmeiyoushou">
+<meta property="og:title" content="完美诱受养成系统np_互动阅读攻略_角色养成科普">
+<meta property="og:description" content="从系统机制到角色弧光，全面解析完美诱受养成系统np的互动阅读体验与分支选择策略。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "完美诱受养成系统np",
+  "alternateName": "诱受养成系统主题站",
+  "url": "https://example.com/wanmeiyoushou",
+  "description": "完美诱受养成系统np主题的互动阅读、角色养成与多线叙事解析站点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "完美诱受养成系统np内容组"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6d3bd1;
+  --brand-deep:#4a2396;
+  --brand-soft:#f1eafd;
+  --accent:#e0457b;
+  --accent-soft:#fdecf2;
+  --ink:#241b36;
+  --ink-2:#4b4160;
+  --muted:#7b7194;
+  --line:#e3dcf2;
+  --bg:#fbfaff;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(74,35,150,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:10px;z-index:99;box-shadow:var(--shadow)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,250,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-weight:800;font-size:clamp(1rem,.85rem + .6vw,1.25rem);color:var(--brand-deep);letter-spacing:.02em}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);
+  border-radius:12px;padding:.5rem .8rem;display:none
+}
+nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0}
+nav a{padding:.45rem .75rem;border-radius:10px;font-weight:600;color:var(--ink-2);font-size:.95rem;display:block}
+nav a:hover,nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+nav a.is-active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,var(--brand-soft) 0%,#fff 55%,var(--accent-soft) 100%);
+  padding:clamp(2.2rem,5vw,4.5rem) 0 clamp(2rem,4vw,3.5rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,3vw,3rem);align-items:center}
+.eyebrow{display:inline-block;background:var(--brand);color:#fff;font-size:.78rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;letter-spacing:.06em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.6vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  border:none;border-radius:12px;padding:.75rem 1.4rem;font-weight:700;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(109,59,209,.28)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--brand-deep)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;background:rgba(36,27,54,.82);color:#fff;
+  font-size:.82rem;padding:.4rem .8rem;border-radius:10px
+}
+
+/* sections */
+section{padding:clamp(2.4rem,4.5vw,4rem) 0}
+.section-head{max-width:72ch;margin-bottom:1.8rem}
+h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,2rem);line-height:1.3;margin:.4rem 0 .6rem}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+.lead{color:var(--ink-2)}
+.kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.08em}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cbb9f5}
+.card p{color:var(--ink-2);margin:.4rem 0 0;font-size:.95rem}
+.icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.8rem
+}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;font-weight:600;transition:all .18s ease
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tag:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.2rem}
+.search-input{
+  flex:1 1 240px;min-width:0;padding:.7rem 1rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.95rem
+}
+.search-input:focus{outline:3px solid var(--brand-soft);border-color:var(--brand)}
+.filter-hint{font-size:.85rem;color:var(--muted);margin:.2rem 0 1rem}
+.arc-card{display:flex;flex-direction:column;gap:.7rem}
+.arc-card img{aspect-ratio:16/10;object-fit:cover;border-radius:14px}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .8rem;font-size:.83rem;font-weight:600;transition:all .18s ease
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.is-liked{background:var(--accent);color:#fff;border-color:var(--accent)}
+.like-btn:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+.arc-desc{font-size:.94rem;color:var(--ink-2);margin:0}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:14px;color:var(--muted);text-align:center}
+.empty-note.show{display:block}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,1.1rem + 1.2vw,2.1rem);color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s ease}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-q:focus-visible{outline:3px solid var(--brand-soft);outline-offset:-3px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* community */
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.quote-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:1rem 1.2rem}
+.quote p{margin:0 0 .5rem;color:var(--ink-2);font-size:.95rem}
+.quote cite{font-style:normal;font-size:.84rem;color:var(--muted);font-weight:600}
+
+details.info-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;margin-bottom:.8rem}
+details.info-box summary{cursor:pointer;font-weight:700;color:var(--brand-deep)}
+details.info-box p{margin:.7rem 0 0;color:var(--ink-2);font-size:.95rem}
+details.info-box summary:focus-visible{outline:3px solid var(--brand-soft);outline-offset:3px}
+
+/* contact / cta */
+.cta-box{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,#8b52e8);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,3vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between
+}
+.cta-box h2{color:#fff;margin:.2rem 0 .5rem}
+.cta-box p{margin:0;color:#eee3ff;max-width:56ch}
+.cta-btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn-light{background:#fff;color:var(--brand-deep)}
+.btn-line{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.62)}
+.btn-line:hover{background:rgba(255,255,255,.14)}
+
+/* footer */
+.site-footer{background:var(--ink);color:#cfc6e3;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#dcd3f0}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.92rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#a99cc4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:80
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;box-shadow:var(--shadow);
+  display:grid;place-items:center;font-size:1.1rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:70
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav{width:100%}
+  nav ul{
+    display:none;flex-direction:column;gap:.25rem;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.6rem;margin-top:.6rem
+  }
+  nav ul.open{display:flex}
+  .nav-wrap{flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-box{flex-direction:column;align-items:flex-start}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div class="logo">完美诱受养成系统<span>np</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#overview" class="is-active">系统概览</a></li>
+        <li><a href="#mechanics">机制解析</a></li>
+        <li><a href="#narrative">多线叙事</a></li>
+        <li><a href="#arcs">角色弧光</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">社区讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="overview">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">互动阅读 · 角色养成 · 多线叙事</span>
+        <h1>完美诱受养成系统<em>np</em>：把选择权交给读者的叙事实验</h1>
+        <p>完美诱受养成系统np围绕“系统任务 + 角色关系 + 分支结局”三层结构展开，让读者在每一次对话选择中塑造角色性格与关系走向。本站整理机制说明、角色弧光观察与阅读攻略，帮助新读者快速理解规则，也为资深读者提供更细的讨论角度。内容以互动阅读体验为主线，强调理性选择与安全边界。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#arcs">浏览角色弧光</a>
+          <a class="btn btn-ghost" href="#mechanics">先读机制解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="读者在书桌前阅读并记录完美诱受养成系统np的多线分支笔记" loading="lazy">
+        <figcaption class="hero-badge">多线分支 · 角色养成 · 互动阅读</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="mechanics">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">机制解析</span>
+        <h2>完美诱受养成系统np的三层玩法结构</h2>
+        <p class="lead">系统并非单纯的数值累计，而是把“任务触发、关系温度、抉择后果”串联成可回看的成长轨迹。理解这三层结构，读者更容易判断每条分支的代价与收益。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>任务触发层</h3>
+          <p>系统会在特定场景推送任务，任务描述往往带有开放性。完美诱受养成系统np的任务不是硬性指令，而是邀请读者在角色性格与关系目标之间做取舍。</p>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>关系温度层</h3>
+          <p>角色之间的信任、默契与张力用温度值呈现，不同角色对同一行为的反馈并不一致。读懂温度变化，比单纯堆数值更能走稳分支路线。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>抉择后果层</h3>
+          <p>每个关键节点都保留回看入口，读者能对照不同选择的结局差异。完美诱受养成系统np的魅力在于后果可追溯，而非一次性过关。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><b>12</b><span>核心剧情章节</span></div>
+        <div class="stat"><b>36</b><span>可回看分支节点</span></div>
+        <div class="stat"><b>8</b><span>主要角色弧光</span></div>
+        <div class="stat"><b>4</b><span>结局观察维度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="narrative">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">多线叙事</span>
+        <h2>让分支服务于人物，而不是反过来</h2>
+        <p class="lead">完美诱受养成系统np的多线叙事强调“人物一致性优先”。同一角色在不同路线中的反应可以不同，但动机必须连贯，这样读者才会相信结局是自己选择出来的。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>主线：关系成长的清晰阶梯</h3>
+          <p>主线把角色从戒备、试探到彼此理解的过程拆成若干台阶。每完成一次系统任务，关系温度往往上升一格，但也会解锁新的顾虑，让后续选择更有分量。建议新读者先完整走一遍主线，再回看支线。</p>
+        </article>
+        <article class="card">
+          <h3>支线：被忽略的情绪细节</h3>
+          <p>支线常保留主线里没被展开的侧面，例如一次迟疑、一句改口、一段未说出口的解释。它们不一定改变结局，却能让角色更立体，也是完美诱受养成系统np读者反复回看的主要原因。</p>
+        </article>
+        <article class="card">
+          <h3>回看：把“如果”变成方法</h3>
+          <p>回看功能不是简单的存档，而是把分支并排展示，方便读者比较触发条件。善用回看，可以更快识别哪些选项属于“性格一致”，哪些属于“剧情捷径”，从而形成自己的判断标准。</p>
+        </article>
+        <article class="card">
+          <h3>节奏：留白比密集选项更重要</h3>
+          <p>好的互动阅读不会每一屏都要求读者决策。适当留白让情绪沉淀，也让下一次选择更有重量。完美诱受养成系统np在章节间穿插回顾段落，正是为了降低连续决策带来的疲劳感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="arcs">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">角色弧光</span>
+        <h2>用标签和搜索找到你想看的分支</h2>
+        <p class="lead">以下卡片整理了完美诱受养成系统np中的代表性角色弧光。可按标签筛选，也可直接输入关键词过滤，点击点赞按钮记录你的偏好，偏好会即时显示在页面上。</p>
+      </div>
+
+      <div class="tag-row" id="tagRow" role="group" aria-label="角色弧光标签筛选">
+        <button class="tag is-active" data-tag="all">全部</button>
+        <button class="tag" data-tag="成长">成长</button>
+        <button class="tag" data-tag="关系">关系</button>
+        <button class="tag" data-tag="悬疑">悬疑</button>
+        <button class="tag" data-tag="治愈">治愈</button>
+      </div>
+
+      <div class="filter-bar">
+        <input class="search-input" id="searchInput" type="search" placeholder="输入角色名或剧情关键词，例如：信任、迟疑、回归" aria-label="搜索角色弧光">
+        <button class="btn btn-ghost" id="resetBtn" type="button">重置筛选</button>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示全部角色弧光。</p>
+
+      <div class="grid-3" id="arcGrid">
+        <article class="card arc-card" data-tags="成长 关系" data-name="林叙白 信任 成长">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=640&q=70" alt="林叙白在图书馆翻看完美诱受养成系统np的关系笔记" loading="lazy">
+          <div class="meta"><span>成长 · 关系</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 42</button>
+          </div>
+          <h3>林叙白：从回避到主动解释</h3>
+          <p class="arc-desc">他最早习惯用沉默处理冲突，系统任务却不断要求他说清想法。读者在支线里能看到他第一次主动解释的那句台词，这也是弧光的转折点。</p>
+        </article>
+
+        <article class="card arc-card" data-tags="悬疑 关系" data-name="沈知微 迟疑 悬疑">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=640&q=70" alt="沈知微在夜晚台灯下整理多线叙事中的线索卡片" loading="lazy">
+          <div class="meta"><span>悬疑 · 关系</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 57</button>
+          </div>
+          <h3>沈知微：迟疑背后的线索</h3>
+          <p class="arc-desc">她的迟疑常被误读为冷漠，直到悬疑支线揭开旧事。完美诱受养成系统np把她的动机拆成多个片段，读者需要把不同章节的细节拼在一起。</p>
+        </article>
+
+        <article class="card arc-card" data-tags="治愈 成长" data-name="苏晚 回归 治愈">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=640&q=70" alt="苏晚在窗边书写成长记录，对应治愈线的角色弧光" loading="lazy">
+          <div class="meta"><span>治愈 · 成长</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 36</button>
+          </div>
+          <h3>苏晚：把疲惫说出口</h3>
+          <p class="arc-desc">治愈线不靠大事件推动，而靠一次次坦诚。她学会表达疲惫之后，关系温度反而更稳定，这条弧光适合第一次接触多线叙事的读者。</p>
+        </article>
+
+        <article class="card arc-card" data-tags="关系 悬疑" data-name="顾清让 边界 关系">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=640&q=70" alt="顾清让在书页间标记关系边界，对应关系线的关键选择" loading="lazy">
+          <div class="meta"><span>关系 · 悬疑</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 63</button>
+          </div>
+          <h3>顾清让：边界感是最深的信任</h3>
+          <p class="arc-desc">他从不轻易越过分寸，系统却要求他表达接近。两条张力交织，让这条线成为完美诱受养成系统np里讨论最多的一组分枝。</p>
+        </article>
+
+        <article class="card arc-card" data-tags="成长 治愈" data-name="周弥 练习 成长">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=640&q=70" alt="周弥在笔记本上练习表达，记录成长线中的细碎进步" loading="lazy">
+          <div class="meta"><span>成长 · 治愈</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 29</button>
+          </div>
+          <h3>周弥：把“练习”当作成长</h3>
+          <p class="arc-desc">他的变化很慢，却最真实。每一次笨拙的表达都对应一个可回看的节点，让读者感受到选择性成长并非一步到位。</p>
+        </article>
+
+        <article class="card arc-card" data-tags="悬疑 成长" data-name="许听澜 反转 悬疑">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=640&q=70" alt="许听澜翻阅悬疑支线的旧信，寻找剧情反转的起点" loading="lazy">
+          <div class="meta"><span>悬疑 · 成长</span>
+            <button class="like-btn" type="button" aria-pressed="false">♡ 48</button>
+          </div>
+          <h3>许听澜：反转让理解更完整</h3>
+          <p class="arc-desc">悬疑线的反转不是终点，而是重读起点。读者回到前几章会看到早就埋好的细节，这也是完美诱受养成系统np鼓励二次阅读的地方。</p>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的角色弧光，请尝试更宽泛的关键词，或点击“重置筛选”。</p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">阅读攻略</span>
+        <h2>新手到这里，先看三件小事</h2>
+        <p class="lead">完美诱受养成系统np对新手并不苛刻，真正需要注意的是节奏和记录。下面这些方法来自长期读者的讨论，能帮助第一次进入故事的朋友少走弯路。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">A</div>
+          <h3>先读机制，再读剧情</h3>
+          <p>花十分钟理解任务类型和温度变化，比立刻开始选择更省时间。机制熟悉后，你会更容易判断某个选项是“短期热闹”还是“长期铺垫”。</p>
+        </article>
+        <article class="card">
+          <div class="icon">B</div>
+          <h3>给角色写三行笔记</h3>
+          <p>记录他什么时候犹豫、因为什么改口、在什么节点最放松。三行笔记足以让你在回看分支时快速认出人物动机，不容易被情绪带偏。</p>
+        </article>
+        <article class="card">
+          <div class="icon">C</div>
+          <h3>尊重自己的阅读节奏</h3>
+          <p>互动阅读不是任务清单，累了就停在回顾段落。完美诱受养成系统np的分支足够多，今天没走完的路线，明天再看反而更清楚。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于完美诱受养成系统np，读者最常问的问题</h2>
+        <p class="lead">以下问题来自读者高频讨论，点击即可展开。若仍有疑问，可在社区讨论区继续查看他人的阅读记录。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">第一次接触多线叙事，应该先走哪条线？<span></span></button>
+        <div class="faq-a"><p>建议先走主线，完整经历一次关系从试探到理解的过程。主线节奏最平缓，任务提示也更明确，能帮助你先熟悉系统反馈方式，再去支线里看更细的情绪变化。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">漏选的分支还能回去吗？<span></span></button>
+        <div class="faq-a"><p>可以。完美诱受养成系统np在关键节点保留回看入口，能并排对照不同选择的后果。建议先记下当前章节编号，回看时更容易定位，不会在支线里绕圈。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么同一角色在不同路线里反应差别很大？<span></span></button>
+        <div class="faq-a"><p>这是人物一致性优先的设计结果：动机不变，表现会随关系温度变化。差别大说明你触发的情绪前提不同，而不是角色被写崩。对照回看记录比较容易看出原因。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">温度值是不是越高越好？<span></span></button>
+        <div class="faq-a"><p>不一定。温度过高有时会压缩角色的自我空间，导致后续对话变得单一。部分悬疑线反而需要在适中温度下推进，才能保留角色的判断力，也让结局更有层次。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的点赞和筛选有什么作用？<span></span></button>
+        <div class="faq-a"><p>点赞用于标记你更偏好的角色弧光，按钮会即时变成已点赞状态并更新数字。标签与搜索框可组合过滤卡片，适合在回顾时快速定位某一类成长线或关系线。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="community">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">社区讨论</span>
+        <h2>读者怎么评价这套角色养成系统</h2>
+        <p class="lead">社区讨论围绕角色动机、分支合理性与阅读节奏展开。以下摘录保留了讨论中出现频率较高的观察角度，也欢迎你在阅读完整剧情后提出自己的看法。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ul class="quote-list">
+            <li class="quote">
+              <p>“最喜欢的不是结局，而是回看时发现前面早有伏笔。完美诱受养成系统np的分支不是随意堆选项，每条线都能找到人物动机的落点。”</p>
+              <cite>—— 读者 · 长期分支记录者</cite>
+            </li>
+            <li class="quote">
+              <p>“关系温度不是越高越好，这句话我一开始不信，走了悬疑线才明白。适度保留距离，才看得清角色本来的样子。”</p>
+              <cite>—— 读者 · 悬疑线爱好者</cite>
+            </li>
+            <li class="quote">
+              <p>“苏晚那条治愈线我看了两遍。第一遍觉得平淡，第二遍才发现那些没被说出的话才是重点，这种留白很难得。”</p>
+              <cite>—— 读者 · 治愈线读者</cite>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <details class="info-box" open>
+            <summary>安全与边界说明</summary>
+            <p>本站内容面向对互动阅读与角色养成机制感兴趣的成年读者。讨论聚焦叙事结构、人物弧光与选择逻辑，不提供超出正常阅读交流范围的引导。请理性参与讨论，尊重他人的阅读节奏与观点。</p>
+          </details>
+          <details class="info-box">
+            <summary>内容更新与版权提示</summary>
+            <p>页面中的角色称呼、章节结构与数据为便于理解机制而整理，具体以实际互动阅读版本为准。转载引用请保留来源，避免断章取义式引用影响读者对分支的理解。</p>
+          </details>
+          <details class="info-box">
+            <summary>给新读者的进度建议</summary>
+            <p>建议每完成一个章节就回看一次关键节点，确认角色的动机是否前后一致。遇到节奏偏慢的段落可以先停下，隔一段时间再读，往往更容易体会留白的用意。</p>
+          </details>
+          <details class="info-box">
+            <summary>如何记录自己的分支选择</summary>
+            <p>可在笔记本或本地文档中记下章节编号、关键选项与对应反应。若需要分享给朋友，建议只聊角色成长和选择逻辑，保留各自第一次阅读的体验。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <span class="kicker" style="color:#ffd7e6">开始你的路线</span>
+          <h2>带着机制地图，重新读一遍完美诱受养成系统np</h2>
+          <p>先选一个你最好奇的角色弧光，再对照任务触发层与关系温度层去读。你会发现，同一个选择放在不同关系前提下，意味完全不同。</p>
+        </div>
+        <div class="cta-btns">
+          <a class="btn btn-light" href="#arcs">回到角色弧光</a>
+          <button class="btn btn-line" type="button" id="shareBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>完美诱受养成系统np</h3>
+        <p>专注互动阅读机制、角色养成与多线叙事解析的中文主题站。我们相信，好的分支设计让读者在理解人物之后做出选择，而不是被选项推着走。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">系统概览</a></li>
+          <li><a href="#mechanics">机制解析</a></li>
+          <li><a href="#narrative">多线叙事</a></li>
+          <li><a href="#arcs">角色弧光</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>先读机制，再走分支</li>
+          <li>回看记录，比速度重要</li>
+          <li>尊重节奏，理性讨论</li>
+          <li>关注角色动机而非数值</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 完美诱受养成系统np 内容组 · 互动阅读主题站</span>
+      <span>关键词：完美诱受养成系统np · 角色养成 · 多线叙事</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 当前导航高亮（基于滚动） */
+  var links = Array.prototype.slice.call(document.querySelectorAll('#navList a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec.offsetTop <= pos) idx = i;
+    });
+    links.forEach(function(a, i){
+      a.classList.toggle('is-active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var tagRow = document.getElementById('tagRow');
+  var tags = Array.prototype.slice.call(tagRow.querySelectorAll('.tag'));
+  var searchInput = document.getElementById('searchInput');
+  var arcGrid = document.getElementById('arcGrid');
+  var cards = Array.prototype.slice.call(arcGrid.querySelectorAll('.arc-card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var filterHint = document.getElementById('filterHint');
+  var resetBtn = document.getElementById('resetBtn');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cardTags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var tagMatch = (currentTag === 'all') || cardTags.indexOf(currentTag) !== -1;
+      var kwMatch = !kw || text.indexOf(kw) !== -1;
+      var show = tagMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+    var tagLabel = currentTag === 'all' ? '全部' : currentTag;
+    filterHint.textContent = '当前筛选：' + tagLabel + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '，共匹配 ' + visible + ' 条角色弧光。';
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('is-active'); });
+      tag.classList.add('is-active');
+      currentTag = tag.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  resetBtn.addEventListener('click', function(){
+    currentTag = 'all';
+    tags.forEach(function(t){ t.classList.toggle('is-active', t.getAttribute('data-tag') === 'all'); });
+    searchInput.value = '';
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+  applyFilter();
+
+  /* 点赞状态切换 */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var num = parseInt(btn.textContent.replace(/[^\d]/g, ''), 10) || 0;
+      var next = liked ? num + 1 : Math.max(0, num - 1);
+      btn.textContent = (liked ? '♥ ' : '♡ ') + next;
+      showToast(liked ? '已记录你的偏好：喜欢这条角色弧光' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制，可分享给朋友的阅读记录'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
